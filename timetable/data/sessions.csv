@@ -1,0 +1,750 @@
+faculty_id,faculty,day,start,end,course_code,course_title,section_id,program,batch_section,room
+F01,Dr. Tafseer Ahmed Khan,Monday,18:00,18:50,CS6610,Information Retrieval Techniques,CS6610-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Monday,18:00,18:50,CS8610,Information Retrieval Techniques,CS8610-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Monday,19:00,19:50,CS6610,Information Retrieval Techniques,CS6610-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Monday,19:00,19:50,CS8610,Information Retrieval Techniques,CS8610-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Monday,20:00,20:50,CS6610,Information Retrieval Techniques,CS6610-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Monday,20:00,20:50,CS8610,Information Retrieval Techniques,CS8610-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,CG-C7
+F01,Dr. Tafseer Ahmed Khan,Thursday,18:00,18:50,CS4740,Deep Learning,CS4740-FA26-BS(CS)-FA23-AE,BS(CS),FA23-AE,CG-C1
+F01,Dr. Tafseer Ahmed Khan,Thursday,18:00,18:50,CS6650,Deep Learning,CS6650-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C1
+F01,Dr. Tafseer Ahmed Khan,Thursday,19:00,19:50,CS4740,Deep Learning,CS4740-FA26-BS(CS)-FA23-AE,BS(CS),FA23-AE,CG-C1
+F01,Dr. Tafseer Ahmed Khan,Thursday,19:00,19:50,CS6650,Deep Learning,CS6650-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C1
+F01,Dr. Tafseer Ahmed Khan,Thursday,20:00,20:50,CS4740,Deep Learning,CS4740-FA26-BS(CS)-FA23-AE,BS(CS),FA23-AE,CG-C1
+F01,Dr. Tafseer Ahmed Khan,Thursday,20:00,20:50,CS6650,Deep Learning,CS6650-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C1
+F02,Dr. Sharaf Hussain,Monday,15:20,16:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,Library Seminar Hall
+F02,Dr. Sharaf Hussain,Monday,16:20,17:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,Library Seminar Hall
+F02,Dr. Sharaf Hussain,Tuesday,16:20,17:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,Library Seminar Hall
+F02,Dr. Sharaf Hussain,Tuesday,18:00,18:50,CS5640,Machine Learning,CS5640-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CF-C7
+F02,Dr. Sharaf Hussain,Tuesday,19:00,19:50,CS5640,Machine Learning,CS5640-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CF-C7
+F02,Dr. Sharaf Hussain,Tuesday,20:00,20:50,CS5640,Machine Learning,CS5640-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CF-C7
+F02,Dr. Sharaf Hussain,Thursday,14:20,15:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,Library Seminar Hall
+F02,Dr. Sharaf Hussain,Thursday,15:20,16:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,Library Seminar Hall
+F02,Dr. Sharaf Hussain,Friday,16:20,17:10,CS3310,Artificial Intelligence,CS3310-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,Library Seminar Hall
+F03,Dr. Farooq Alam,Tuesday,13:20,14:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DF-C1
+F03,Dr. Farooq Alam,Wednesday,12:00,12:50,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,AF-C2
+F03,Dr. Farooq Alam,Wednesday,13:20,14:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,AF-C2
+F03,Dr. Farooq Alam,Wednesday,14:20,15:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C11
+F03,Dr. Farooq Alam,Wednesday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C11
+F03,Dr. Farooq Alam,Friday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,CG-C3
+F03,Dr. Farooq Alam,Friday,18:00,18:50,CS5320,Big Data,CS5320-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F03,Dr. Farooq Alam,Friday,18:00,18:50,CS7350,Big Data,CS7350-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,DB-C3
+F03,Dr. Farooq Alam,Friday,19:00,19:50,CS5320,Big Data,CS5320-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F03,Dr. Farooq Alam,Friday,19:00,19:50,CS7350,Big Data,CS7350-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,DB-C3
+F03,Dr. Farooq Alam,Friday,20:00,20:50,CS5320,Big Data,CS5320-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F03,Dr. Farooq Alam,Friday,20:00,20:50,CS7350,Big Data,CS7350-FA26-PHD(CS)-SP26-AE,PHD(CS),SP26-AE,DB-C3
+F04,Dr. Umer Siddiqui,Monday,08:00,08:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C11
+F04,Dr. Umer Siddiqui,Monday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F04,Dr. Umer Siddiqui,Tuesday,09:00,09:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F04,Dr. Umer Siddiqui,Tuesday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F04,Dr. Umer Siddiqui,Tuesday,12:00,12:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C11
+F04,Dr. Umer Siddiqui,Tuesday,13:20,14:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,AF-C1
+F04,Dr. Umer Siddiqui,Thursday,15:20,16:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,AG-C2
+F04,Dr. Umer Siddiqui,Thursday,16:20,17:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,AG-C2
+F04,Dr. Umer Siddiqui,Friday,15:20,16:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,DF-C1
+F05,Nauman Hafeez Ansari,Monday,18:00,18:50,CS5221,Cyber Security,CS5221-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C6
+F05,Nauman Hafeez Ansari,Monday,19:00,19:50,CS5221,Cyber Security,CS5221-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C6
+F05,Nauman Hafeez Ansari,Monday,20:00,20:50,CS5221,Cyber Security,CS5221-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C6
+F05,Nauman Hafeez Ansari,Tuesday,08:00,08:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DG-C4
+F05,Nauman Hafeez Ansari,Tuesday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DG-C4
+F05,Nauman Hafeez Ansari,Wednesday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DG-C5
+F05,Nauman Hafeez Ansari,Wednesday,13:20,14:10,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DG-C5
+F06,Fouzia Naz,Monday,12:00,12:50,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DF-C3
+F06,Fouzia Naz,Monday,13:20,14:10,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DF-C3
+F06,Fouzia Naz,Tuesday,12:00,12:50,CS2620,Discrete Structures,CS2620-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DF-C3
+F06,Fouzia Naz,Tuesday,13:20,14:10,CS2620,Discrete Structures,CS2620-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DF-C3
+F06,Fouzia Naz,Thursday,10:00,10:50,CS2620,Discrete Structures,CS2620-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DB-C9
+F06,Fouzia Naz,Friday,13:20,14:10,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DB-C9
+F07,Syed Zaid Irshad,Monday,18:00,18:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F07,Syed Zaid Irshad,Monday,18:00,18:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(PM)-SP25-AE,MS(PM),SP25-AE,DB-C3
+F07,Syed Zaid Irshad,Monday,19:00,19:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F07,Syed Zaid Irshad,Monday,19:00,19:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(PM)-SP25-AE,MS(PM),SP25-AE,DB-C3
+F07,Syed Zaid Irshad,Monday,20:00,20:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,DB-C3
+F07,Syed Zaid Irshad,Monday,20:00,20:50,CS5790,Agentic AI Systems Engineering,CS5790-FA26-MS(PM)-SP25-AE,MS(PM),SP25-AE,DB-C3
+F07,Syed Zaid Irshad,Wednesday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AF-C1
+F07,Syed Zaid Irshad,Friday,10:00,10:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DG-C4
+F07,Syed Zaid Irshad,Friday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DG-C4
+F07,Syed Zaid Irshad,Saturday,08:00,08:50,CS4790,Agentic AI Systems Engineering,CS4790-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,DB-C3
+F07,Syed Zaid Irshad,Saturday,09:00,09:50,CS4790,Agentic AI Systems Engineering,CS4790-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,DB-C3
+F07,Syed Zaid Irshad,Saturday,10:00,10:50,CS4790,Agentic AI Systems Engineering,CS4790-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,DB-C3
+F08,Faisal Feroz,Wednesday,09:00,09:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,CG-C9
+F08,Faisal Feroz,Wednesday,10:00,10:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,CF-C1
+F08,Faisal Feroz,Wednesday,15:20,16:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F08,Faisal Feroz,Wednesday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F08,Faisal Feroz,Thursday,11:00,11:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,CG-C9
+F08,Faisal Feroz,Friday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F08,Faisal Feroz,Saturday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CG-C2
+F08,Faisal Feroz,Saturday,12:00,12:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CG-C2
+F08,Faisal Feroz,Saturday,13:20,14:10,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CG-C2
+F09,Huma Rashid,Monday,08:00,08:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CG-C4
+F09,Huma Rashid,Monday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CG-C4
+F09,Huma Rashid,Monday,13:20,14:10,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F09,Huma Rashid,Wednesday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C6
+F09,Huma Rashid,Wednesday,10:00,10:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C6
+F09,Huma Rashid,Thursday,13:20,14:10,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,DB-C9
+F09,Huma Rashid,Friday,10:00,10:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F09,Huma Rashid,Friday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F09,Huma Rashid,Friday,13:20,14:10,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CG-C4
+F10,Shumaila,Monday,10:00,10:50,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,BG-C5
+F10,Shumaila,Monday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,CG-C8
+F10,Shumaila,Monday,15:20,16:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,CG-C8
+F10,Shumaila,Tuesday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C4
+F10,Shumaila,Tuesday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C7
+F10,Shumaila,Tuesday,15:20,16:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C7
+F10,Shumaila,Wednesday,08:00,08:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C4
+F10,Shumaila,Wednesday,09:00,09:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C4
+F10,Shumaila,Wednesday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,CG-C8
+F10,Shumaila,Friday,10:00,10:50,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,DF-C3
+F10,Shumaila,Friday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,DF-C3
+F10,Shumaila,Friday,16:20,17:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DG-C5
+F11,Parkash Lohana,Wednesday,15:20,16:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-CM,BS(CS),SP23-CM,CG-C6
+F11,Parkash Lohana,Wednesday,16:20,17:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-CM,BS(CS),SP23-CM,CG-C6
+F11,Parkash Lohana,Thursday,15:20,16:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(SE)-SP23-AM,BS(SE),SP23-AM,CG-C8
+F11,Parkash Lohana,Thursday,16:20,17:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(SE)-SP23-AM,BS(SE),SP23-AM,CG-C8
+F11,Parkash Lohana,Friday,14:20,15:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(SE)-SP23-AM,BS(SE),SP23-AM,CG-C8
+F11,Parkash Lohana,Friday,16:20,17:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-CM,BS(CS),SP23-CM,DG-C4
+F12,Ahsan,Monday,11:00,11:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C6
+F12,Ahsan,Tuesday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C9
+F12,Ahsan,Tuesday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C9
+F12,Ahsan,Wednesday,10:00,10:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C7
+F12,Ahsan,Wednesday,12:00,12:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C6
+F12,Ahsan,Wednesday,13:20,14:10,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C6
+F12,Ahsan,Wednesday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C9
+F12,Ahsan,Thursday,09:00,09:50,NS1240,Applied Physics,NS1240-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,CG-C7
+F12,Ahsan,Thursday,10:00,10:50,NS1240,Applied Physics,NS1240-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,CG-C7
+F12,Ahsan,Thursday,12:00,12:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C7
+F12,Ahsan,Thursday,13:20,14:10,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C7
+F12,Ahsan,Friday,10:00,10:50,NS1240,Applied Physics,NS1240-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,DF-C1
+F13,Abdul Basit,Monday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,Library Seminar Hall
+F13,Abdul Basit,Monday,12:00,12:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,Library Seminar Hall
+F13,Abdul Basit,Tuesday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,DG-C1
+F13,Abdul Basit,Tuesday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,CG-C7
+F13,Abdul Basit,Tuesday,15:20,16:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,AF-C1
+F13,Abdul Basit,Tuesday,16:20,17:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,AF-C1
+F13,Abdul Basit,Wednesday,09:00,09:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,Library Seminar Hall
+F13,Abdul Basit,Wednesday,10:00,10:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,Library Seminar Hall
+F13,Abdul Basit,Wednesday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,CG-C7
+F13,Abdul Basit,Wednesday,12:00,12:50,CS1230,Digital Logic Design,CS1230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,CG-C7
+F13,Abdul Basit,Wednesday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C9
+F13,Abdul Basit,Wednesday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C9
+F13,Abdul Basit,Thursday,09:00,09:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,BG-C5
+F13,Abdul Basit,Thursday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CF-C1
+F13,Abdul Basit,Thursday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C9
+F13,Abdul Basit,Friday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,BG-C5
+F13,Abdul Basit,Friday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,BG-C5
+F13,Abdul Basit,Friday,15:20,16:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,AF-C1
+F14,Abdul Ghafoor,Tuesday,08:00,08:50,CS2320,AI Programming with Python,CS2320-FA26-BS(AF)-SP25-AM,BS(AF),SP25-AM,CS-C1
+F14,Abdul Ghafoor,Wednesday,10:00,10:50,CS2320,AI Programming with Python,CS2320-FA26-BS(AF)-SP25-AM,BS(AF),SP25-AM,CS-C1
+F14,Abdul Ghafoor,Wednesday,11:00,11:50,CS2320,AI Programming with Python,CS2320-FA26-BS(AF)-SP25-AM,BS(AF),SP25-AM,CS-C1
+F14,Abdul Ghafoor,Wednesday,15:20,16:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,CG-C8
+F14,Abdul Ghafoor,Wednesday,16:20,17:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,CG-C8
+F14,Abdul Ghafoor,Thursday,10:00,10:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F14,Abdul Ghafoor,Thursday,11:00,11:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F14,Abdul Ghafoor,Friday,11:00,11:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C4
+F14,Abdul Ghafoor,Friday,12:00,12:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C4
+F14,Abdul Ghafoor,Friday,15:20,16:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,CG-C8
+F15,Amjad Ali,Monday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(FT)-FA25-AM,BS(FT),FA25-AM,BG-C4
+F15,Amjad Ali,Monday,10:00,10:50,CS1310,No Code Programming for Business,CS1310-FA26-BS(CB)-SP26-AM,BS(CB),SP26-AM,CS-C1
+F15,Amjad Ali,Monday,11:00,11:50,CS1310,No Code Programming for Business,CS1310-FA26-BS(CB)-SP26-AM,BS(CB),SP26-AM,CS-C1
+F15,Amjad Ali,Monday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,AG-C1
+F15,Amjad Ali,Monday,15:20,16:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,AG-C1
+F15,Amjad Ali,Tuesday,15:20,16:10,CS3510,Compiler Construction,CS3510-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,AG-C2
+F15,Amjad Ali,Tuesday,16:20,17:10,CS3510,Compiler Construction,CS3510-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,AG-C2
+F15,Amjad Ali,Wednesday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,AG-C1
+F15,Amjad Ali,Thursday,10:00,10:50,CS1410,Computer Programming,CS1410-FA26-BS(FT)-FA25-AM,BS(FT),FA25-AM,CS-C2
+F15,Amjad Ali,Thursday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(FT)-FA25-AM,BS(FT),FA25-AM,CS-C2
+F15,Amjad Ali,Thursday,14:20,15:10,CS1310,No Code Programming for Business,CS1310-FA26-BS(CB)-SP26-AM,BS(CB),SP26-AM,CS-C1
+F15,Amjad Ali,Friday,14:20,15:10,CS3510,Compiler Construction,CS3510-FA26-BS(CS)-SP23-BM,BS(CS),SP23-BM,DG-C4
+F16,Amna Dilawar,Monday,12:00,12:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C9
+F16,Amna Dilawar,Monday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C9
+F16,Amna Dilawar,Monday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,CG-C7
+F16,Amna Dilawar,Wednesday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,BG-C5
+F16,Amna Dilawar,Wednesday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,BF-C4
+F16,Amna Dilawar,Wednesday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,BF-C4
+F16,Amna Dilawar,Thursday,10:00,10:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,BG-C5
+F16,Amna Dilawar,Thursday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,BG-C5
+F16,Amna Dilawar,Thursday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C9
+F16,Amna Dilawar,Friday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C2
+F16,Amna Dilawar,Friday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C2
+F16,Amna Dilawar,Friday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,AG-C2
+F17,Arshad Ali,Monday,09:00,09:50,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CF-C7
+F17,Arshad Ali,Monday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CF-C7
+F17,Arshad Ali,Tuesday,12:00,12:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,Library Seminar Hall
+F17,Arshad Ali,Tuesday,13:20,14:10,CS2230,Database Management Systems,CS2230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,CF-C4
+F17,Arshad Ali,Tuesday,14:20,15:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,DB-C10
+F17,Arshad Ali,Tuesday,15:20,16:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,DB-C10
+F17,Arshad Ali,Tuesday,16:20,17:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,DB-C10
+F17,Arshad Ali,Wednesday,08:00,08:50,CS2230,Database Management Systems,CS2230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,AF-C2
+F17,Arshad Ali,Wednesday,09:00,09:50,CS2230,Database Management Systems,CS2230-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,AF-C2
+F17,Arshad Ali,Wednesday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CF-C8
+F17,Arshad Ali,Wednesday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CF-C8
+F17,Arshad Ali,Wednesday,16:20,17:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,DG-C3
+F17,Arshad Ali,Friday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,DG-C5
+F17,Arshad Ali,Friday,14:20,15:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,DB-C3
+F17,Arshad Ali,Friday,15:20,16:10,CS4119,Web Engineering,CS4119-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,DB-C3
+F18,Hafiz Muhammad Attaullah,Wednesday,15:20,16:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DG-C5
+F18,Hafiz Muhammad Attaullah,Wednesday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DG-C5
+F18,Hafiz Muhammad Attaullah,Wednesday,18:00,18:50,CS5780,Intelligent Systems Security,CS5780-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,DB-C3
+F18,Hafiz Muhammad Attaullah,Wednesday,19:00,19:50,CS5780,Intelligent Systems Security,CS5780-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,DB-C3
+F18,Hafiz Muhammad Attaullah,Wednesday,20:00,20:50,CS5780,Intelligent Systems Security,CS5780-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,DB-C3
+F18,Hafiz Muhammad Attaullah,Thursday,10:00,10:50,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-DM,BS(CS),FA23-DM,DG-C5
+F18,Hafiz Muhammad Attaullah,Thursday,10:00,10:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,DG-C5
+F18,Hafiz Muhammad Attaullah,Thursday,11:00,11:50,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-DM,BS(CS),FA23-DM,DG-C5
+F18,Hafiz Muhammad Attaullah,Thursday,11:00,11:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,DG-C5
+F18,Hafiz Muhammad Attaullah,Friday,14:20,15:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DF-C3
+F18,Hafiz Muhammad Attaullah,Friday,14:20,15:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-DM,BS(CS),FA23-DM,DF-C3
+F18,Hafiz Muhammad Attaullah,Friday,15:20,16:10,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,DF-C3
+F19,Hamid Umer,Tuesday,09:00,09:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C2
+F19,Hamid Umer,Tuesday,10:00,10:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C2
+F19,Hamid Umer,Tuesday,11:00,11:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AG-C2
+F19,Hamid Umer,Tuesday,12:00,12:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AG-C2
+F19,Hamid Umer,Wednesday,10:00,10:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AG-C2
+F19,Hamid Umer,Wednesday,15:20,16:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-AM,BS(CS),SP23-AM,CG-C2
+F19,Hamid Umer,Wednesday,16:20,17:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-AM,BS(CS),SP23-AM,CG-C2
+F19,Hamid Umer,Thursday,08:00,08:50,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C3
+F19,Hamid Umer,Thursday,09:00,09:50,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C3
+F19,Hamid Umer,Thursday,14:20,15:10,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,AG-C1
+F19,Hamid Umer,Friday,10:00,10:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C6
+F19,Hamid Umer,Friday,11:00,11:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C6
+F19,Hamid Umer,Friday,14:20,15:10,CS4220,Professional Issues in Computing,CS4220-FA26-BS(CS)-SP23-AM,BS(CS),SP23-AM,DF-C1
+F20,Kanwal Iqbal,Monday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,DG-C5
+F20,Kanwal Iqbal,Monday,13:20,14:10,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,DG-C5
+F20,Kanwal Iqbal,Tuesday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DG-C1
+F20,Kanwal Iqbal,Tuesday,10:00,10:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DG-C1
+F20,Kanwal Iqbal,Wednesday,11:00,11:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DF-C3
+F20,Kanwal Iqbal,Wednesday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DF-C3
+F21,Maha Irfan,Monday,11:00,11:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,CG-C9
+F21,Maha Irfan,Monday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C6
+F21,Maha Irfan,Tuesday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F21,Maha Irfan,Thursday,12:00,12:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DF-C1
+F21,Maha Irfan,Thursday,13:20,14:10,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DF-C1
+F21,Maha Irfan,Thursday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C6
+F21,Maha Irfan,Thursday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,CG-C6
+F21,Maha Irfan,Friday,11:00,11:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,DB-C9
+F21,Maha Irfan,Friday,12:00,12:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,DB-C9
+F22,M Khawaja Hassan Nizami,Monday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F22,M Khawaja Hassan Nizami,Tuesday,10:00,10:50,CS3110,Software Engineering,CS3110-FA26-BS(CB)-FA25-AM,BS(CB),FA25-AM,CF-C6
+F22,M Khawaja Hassan Nizami,Tuesday,11:00,11:50,CS3110,Software Engineering,CS3110-FA26-BS(CB)-FA25-AM,BS(CB),FA25-AM,CF-C6
+F22,M Khawaja Hassan Nizami,Tuesday,15:20,16:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,CG-C8
+F22,M Khawaja Hassan Nizami,Tuesday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,CG-C8
+F22,M Khawaja Hassan Nizami,Wednesday,14:20,15:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F22,M Khawaja Hassan Nizami,Wednesday,15:20,16:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F22,M Khawaja Hassan Nizami,Thursday,12:00,12:50,CS3110,Software Engineering,CS3110-FA26-BS(CB)-FA25-AM,BS(CB),FA25-AM,CF-C6
+F22,M Khawaja Hassan Nizami,Thursday,14:20,15:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,CG-C8
+F22,M Khawaja Hassan Nizami,Saturday,08:00,08:50,CS4830,ML OPs and Model Deployment,CS4830-FA26-BS(CS)-SP23-AW,BS(CS),SP23-AW,DG-C4
+F22,M Khawaja Hassan Nizami,Saturday,09:00,09:50,CS4830,ML OPs and Model Deployment,CS4830-FA26-BS(CS)-SP23-AW,BS(CS),SP23-AW,DG-C4
+F22,M Khawaja Hassan Nizami,Saturday,10:00,10:50,CS4830,ML OPs and Model Deployment,CS4830-FA26-BS(CS)-SP23-AW,BS(CS),SP23-AW,DG-C4
+F23,Muhammad Tayyab,Monday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CF-C1
+F23,Muhammad Tayyab,Monday,09:00,09:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CF-C1
+F23,Muhammad Tayyab,Monday,10:00,10:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CF-C1
+F23,Muhammad Tayyab,Tuesday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,DG-C5
+F23,Muhammad Tayyab,Tuesday,09:00,09:50,CS4163,Computer Networks,CS4163-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,DG-C5
+F23,Muhammad Tayyab,Wednesday,09:00,09:50,CS4163,Computer Networks,CS4163-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,DG-C4
+F23,Muhammad Tayyab,Wednesday,10:00,10:50,CS4163,Computer Networks,CS4163-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,DG-C4
+F23,Muhammad Tayyab,Wednesday,15:20,16:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F23,Muhammad Tayyab,Wednesday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F23,Muhammad Tayyab,Thursday,08:00,08:50,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C2
+F23,Muhammad Tayyab,Thursday,09:00,09:50,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C2
+F23,Muhammad Tayyab,Thursday,10:00,10:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,AF-C1
+F23,Muhammad Tayyab,Friday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,CF-C3
+F23,Muhammad Tayyab,Friday,13:20,14:10,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C2
+F23,Muhammad Tayyab,Friday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F24,Muhammad Zohaib Khan,Wednesday,14:20,15:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F24,Muhammad Zohaib Khan,Thursday,14:20,15:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F24,Muhammad Zohaib Khan,Thursday,15:20,16:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F24,Muhammad Zohaib Khan,Friday,08:00,08:50,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DG-C2
+F24,Muhammad Zohaib Khan,Friday,09:00,09:50,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DG-C2
+F24,Muhammad Zohaib Khan,Friday,10:00,10:50,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,DG-C2
+F24,Muhammad Zohaib Khan,Saturday,11:00,11:50,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,CG-C5
+F24,Muhammad Zohaib Khan,Saturday,12:00,12:50,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,CG-C5
+F24,Muhammad Zohaib Khan,Saturday,13:20,14:10,CS4701,Introduction to Data Science,CS4701-FA26-BS(CS)-FA23-AW,BS(CS),FA23-AW,CG-C5
+F25,Qurratulain Faizan,Monday,09:00,09:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C3
+F25,Qurratulain Faizan,Monday,10:00,10:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,CG-C3
+F25,Qurratulain Faizan,Monday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-FA24-AM,BS(FT),FA24-AM,CF-C7
+F25,Qurratulain Faizan,Monday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,CF-C7
+F25,Qurratulain Faizan,Monday,12:00,12:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-FA24-AM,BS(FT),FA24-AM,CF-C7
+F25,Qurratulain Faizan,Monday,12:00,12:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,CF-C7
+F25,Qurratulain Faizan,Tuesday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,AG-C1
+F25,Qurratulain Faizan,Tuesday,12:00,12:50,CS2230,Database Management Systems,CS2230-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,AG-C1
+F25,Qurratulain Faizan,Wednesday,08:00,08:50,CS2230,Database Management Systems,CS2230-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,CF-C8
+F25,Qurratulain Faizan,Thursday,10:00,10:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-FA24-AM,BS(FT),FA24-AM,DG-C1
+F25,Qurratulain Faizan,Thursday,10:00,10:50,CS2230,Database Management Systems,CS2230-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,DG-C1
+F25,Qurratulain Faizan,Thursday,11:00,11:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CF-C1
+F25,Qurratulain Faizan,Thursday,12:00,12:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CF-C1
+F25,Qurratulain Faizan,Friday,12:00,12:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,DG-C4
+F25,Qurratulain Faizan,Friday,13:20,14:10,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,DF-C3
+F26,Rimsha Javed,Monday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DG-C5
+F26,Rimsha Javed,Monday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DG-C5
+F26,Rimsha Javed,Monday,12:00,12:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DF-C1
+F26,Rimsha Javed,Monday,13:20,14:10,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DF-C1
+F26,Rimsha Javed,Tuesday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F26,Rimsha Javed,Tuesday,12:00,12:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F26,Rimsha Javed,Wednesday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DG-C5
+F26,Rimsha Javed,Wednesday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DF-C1
+F26,Rimsha Javed,Friday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F27,Syed Shabi Ul Hasan Naqvi,Monday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CF-C8
+F27,Syed Shabi Ul Hasan Naqvi,Monday,13:20,14:10,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DG-C1
+F27,Syed Shabi Ul Hasan Naqvi,Tuesday,08:00,08:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DF-C3
+F27,Syed Shabi Ul Hasan Naqvi,Tuesday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DF-C3
+F27,Syed Shabi Ul Hasan Naqvi,Thursday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F27,Syed Shabi Ul Hasan Naqvi,Thursday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DB-C11
+F27,Syed Shabi Ul Hasan Naqvi,Thursday,10:00,10:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DB-C11
+F27,Syed Shabi Ul Hasan Naqvi,Friday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F27,Syed Shabi Ul Hasan Naqvi,Friday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DF-C1
+F28,Umatul Shaiya,Tuesday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CF-C3
+F28,Umatul Shaiya,Tuesday,09:00,09:50,CS2320,AI Programming with Python,CS2320-FA26-BBA-SP25-AM,BBA,SP25-AM,BG-C1
+F28,Umatul Shaiya,Tuesday,10:00,10:50,CS2320,AI Programming with Python,CS2320-FA26-BBA-SP25-AM,BBA,SP25-AM,BG-C2
+F28,Umatul Shaiya,Tuesday,12:00,12:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,DG-C1
+F28,Umatul Shaiya,Tuesday,13:20,14:10,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,DG-C1
+F28,Umatul Shaiya,Tuesday,14:20,15:10,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,DG-C1
+F28,Umatul Shaiya,Wednesday,09:00,09:50,CS2320,AI Programming with Python,CS2320-FA26-BBA-SP25-AM,BBA,SP25-AM,CS-C2
+F28,Umatul Shaiya,Wednesday,10:00,10:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DG-C1
+F28,Umatul Shaiya,Wednesday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DG-C1
+F28,Umatul Shaiya,Thursday,12:00,12:50,NS1240,Applied Physics,NS1240-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,AG-C2
+F28,Umatul Shaiya,Thursday,13:20,14:10,NS1240,Applied Physics,NS1240-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,AG-C2
+F28,Umatul Shaiya,Friday,08:00,08:50,NS1240,Applied Physics,NS1240-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,AG-C2
+F29,Abdul Qadeer,Monday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,AG-C3
+F29,Abdul Qadeer,Monday,12:00,12:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,AG-C3
+F29,Abdul Qadeer,Monday,13:20,14:10,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,AG-C3
+F29,Abdul Qadeer,Tuesday,09:00,09:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C1
+F29,Abdul Qadeer,Tuesday,10:00,10:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C1
+F29,Abdul Qadeer,Tuesday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-CM,BS(CS),FA25-CM,CG-C1
+F29,Abdul Qadeer,Thursday,11:00,11:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,DG-C3
+F29,Abdul Qadeer,Thursday,12:00,12:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,DG-C3
+F29,Abdul Qadeer,Thursday,13:20,14:10,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,DG-C3
+F29,Abdul Qadeer,Friday,08:00,08:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C8
+F29,Abdul Qadeer,Friday,09:00,09:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C8
+F29,Abdul Qadeer,Friday,10:00,10:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C8
+F30,Aiman Fatima,Monday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,DB-C10
+F30,Aiman Fatima,Monday,12:00,12:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,DB-C10
+F30,Aiman Fatima,Monday,13:20,14:10,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-DM,BS(CS),FA25-DM,DB-C10
+F30,Aiman Fatima,Tuesday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C3
+F30,Aiman Fatima,Tuesday,12:00,12:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C3
+F30,Aiman Fatima,Tuesday,13:20,14:10,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C3
+F30,Aiman Fatima,Thursday,11:00,11:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,DB-C8
+F30,Aiman Fatima,Thursday,12:00,12:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,DB-C8
+F30,Aiman Fatima,Thursday,13:20,14:10,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,DB-C8
+F31,Dileep Kumar,Monday,11:00,11:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DB-C3
+F31,Dileep Kumar,Monday,12:00,12:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DB-C3
+F31,Dileep Kumar,Monday,13:20,14:10,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DB-C3
+F31,Dileep Kumar,Tuesday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,DG-C3
+F31,Dileep Kumar,Tuesday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,DG-C3
+F31,Dileep Kumar,Tuesday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,DG-C3
+F31,Dileep Kumar,Wednesday,08:00,08:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C8
+F31,Dileep Kumar,Wednesday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C8
+F31,Dileep Kumar,Wednesday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C8
+F31,Dileep Kumar,Friday,08:00,08:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DB-C3
+F31,Dileep Kumar,Friday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DB-C3
+F31,Dileep Kumar,Friday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DB-C3
+F32,Esha Ahsan,Tuesday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C10
+F32,Esha Ahsan,Tuesday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C10
+F32,Esha Ahsan,Tuesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DB-C10
+F32,Esha Ahsan,Tuesday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DB-C10
+F32,Esha Ahsan,Tuesday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DB-C10
+F32,Esha Ahsan,Tuesday,13:20,14:10,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DB-C10
+F32,Esha Ahsan,Thursday,08:00,08:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DB-C3
+F32,Esha Ahsan,Thursday,09:00,09:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DB-C3
+F32,Esha Ahsan,Thursday,10:00,10:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DB-C3
+F32,Esha Ahsan,Friday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,AG-C3
+F32,Esha Ahsan,Friday,11:00,11:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,AG-C3
+F32,Esha Ahsan,Friday,12:00,12:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,AG-C3
+F33,Fizza Batool,Tuesday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,CG-C5
+F33,Fizza Batool,Tuesday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,CG-C5
+F33,Fizza Batool,Tuesday,13:20,14:10,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,CG-C5
+F33,Fizza Batool,Thursday,08:00,08:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DB-C10
+F33,Fizza Batool,Thursday,09:00,09:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DB-C10
+F33,Fizza Batool,Thursday,10:00,10:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DB-C10
+F33,Fizza Batool,Friday,11:00,11:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C1
+F33,Fizza Batool,Friday,12:00,12:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C1
+F33,Fizza Batool,Friday,13:20,14:10,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C1
+F33,Fizza Batool,Friday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,DG-C3
+F33,Fizza Batool,Friday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,DG-C3
+F33,Fizza Batool,Friday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,DG-C3
+F34,Muhammad Kashif Shafiq,Monday,08:00,08:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DG-C3
+F34,Muhammad Kashif Shafiq,Monday,09:00,09:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DG-C3
+F34,Muhammad Kashif Shafiq,Monday,10:00,10:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,DG-C3
+F34,Muhammad Kashif Shafiq,Thursday,10:00,10:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C5
+F34,Muhammad Kashif Shafiq,Thursday,11:00,11:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C5
+F34,Muhammad Kashif Shafiq,Thursday,12:00,12:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-DM,BS(CS),SP25-DM,CG-C5
+F34,Muhammad Kashif Shafiq,Thursday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,DB-C3
+F34,Muhammad Kashif Shafiq,Thursday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,DB-C3
+F34,Muhammad Kashif Shafiq,Thursday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,DB-C3
+F35,Mahrukh Noman,Monday,08:00,08:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CG-C1
+F35,Mahrukh Noman,Monday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CG-C1
+F35,Mahrukh Noman,Monday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CG-C1
+F35,Mahrukh Noman,Tuesday,08:00,08:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F35,Mahrukh Noman,Tuesday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F35,Mahrukh Noman,Tuesday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F35,Mahrukh Noman,Wednesday,08:00,08:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,DB-C3
+F35,Mahrukh Noman,Wednesday,09:00,09:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,DB-C3
+F35,Mahrukh Noman,Wednesday,10:00,10:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,DB-C3
+F35,Mahrukh Noman,Wednesday,11:00,11:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F35,Mahrukh Noman,Wednesday,12:00,12:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F35,Mahrukh Noman,Wednesday,13:20,14:10,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F36,Muhammad Tasbeel Jawed,Tuesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AF)-FA26-AM,BS(AF),FA26-AM,CS-C1
+F36,Muhammad Tasbeel Jawed,Tuesday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AF)-FA26-AM,BS(AF),FA26-AM,CS-C1
+F36,Muhammad Tasbeel Jawed,Tuesday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AF)-FA26-AM,BS(AF),FA26-AM,CS-C1
+F36,Muhammad Tasbeel Jawed,Wednesday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CB)-FA26-AM,BS(CB),FA26-AM,BG-C1
+F36,Muhammad Tasbeel Jawed,Wednesday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CB)-FA26-AM,BS(CB),FA26-AM,BG-C2
+F36,Muhammad Tasbeel Jawed,Wednesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CB)-FA26-AM,BS(CB),FA26-AM,BG-C1
+F36,Muhammad Tasbeel Jawed,Friday,11:00,11:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,DB-C8
+F36,Muhammad Tasbeel Jawed,Friday,12:00,12:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,DB-C8
+F36,Muhammad Tasbeel Jawed,Friday,13:20,14:10,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,DB-C8
+F37,Sandeep Kumar,Monday,08:00,08:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C3
+F37,Sandeep Kumar,Monday,09:00,09:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C3
+F37,Sandeep Kumar,Monday,10:00,10:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,DB-C3
+F37,Sandeep Kumar,Wednesday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BBA-FA26-AM,BBA,FA26-AM,DB-C10
+F37,Sandeep Kumar,Wednesday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BBA-FA26-AM,BBA,FA26-AM,DB-C10
+F37,Sandeep Kumar,Wednesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BBA-FA26-AM,BBA,FA26-AM,DB-C10
+F37,Sandeep Kumar,Thursday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,CG-C1
+F37,Sandeep Kumar,Thursday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,CG-C1
+F37,Sandeep Kumar,Thursday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,CG-C1
+F38,Syed Tahmeed Ali,Monday,14:20,15:10,CS2211,Computer Organization and Assembly Language Lab,CS2211-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Monday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Monday,15:20,16:10,CS2211,Computer Organization and Assembly Language Lab,CS2211-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Monday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Monday,16:20,17:10,CS2211,Computer Organization and Assembly Language Lab,CS2211-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Monday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Tuesday,11:00,11:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DB-C8
+F38,Syed Tahmeed Ali,Tuesday,12:00,12:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DB-C8
+F38,Syed Tahmeed Ali,Tuesday,13:20,14:10,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DB-C8
+F38,Syed Tahmeed Ali,Thursday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DG-C3
+F38,Syed Tahmeed Ali,Thursday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DG-C3
+F38,Syed Tahmeed Ali,Thursday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DG-C3
+F38,Syed Tahmeed Ali,Friday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Friday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C10
+F38,Syed Tahmeed Ali,Friday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C10
+F39,Unaiza Hussain,Tuesday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F39,Unaiza Hussain,Tuesday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F39,Unaiza Hussain,Tuesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F39,Unaiza Hussain,Tuesday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C3
+F39,Unaiza Hussain,Tuesday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C3
+F39,Unaiza Hussain,Tuesday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(SE)-FA24-AM,BS(SE),FA24-AM,DB-C3
+F39,Unaiza Hussain,Wednesday,08:00,08:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CG-C1
+F39,Unaiza Hussain,Wednesday,09:00,09:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CG-C1
+F39,Unaiza Hussain,Wednesday,10:00,10:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CG-C1
+F39,Unaiza Hussain,Thursday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DB-C8
+F39,Unaiza Hussain,Thursday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DB-C8
+F39,Unaiza Hussain,Thursday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DB-C8
+F40,Aleeza,Monday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BBA-FA26-AM,BBA,FA26-AM,CF-C5
+F40,Aleeza,Monday,10:00,10:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BBA-FA26-AM,BBA,FA26-AM,CF-C5
+F40,Aleeza,Monday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F40,Aleeza,Monday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F40,Aleeza,Monday,13:20,14:10,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DB-C8
+F40,Aleeza,Wednesday,11:00,11:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C1
+F40,Aleeza,Wednesday,12:00,12:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C1
+F40,Aleeza,Wednesday,13:20,14:10,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C1
+F40,Aleeza,Friday,09:00,09:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AF)-FA26-AM,BS(AF),FA26-AM,CF-C4
+F40,Aleeza,Friday,10:00,10:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AF)-FA26-AM,BS(AF),FA26-AM,CF-C4
+F41,Maria Ahmed,Tuesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(FT)-FA26-AM,BS(FT),FA26-AM,DG-C3
+F41,Maria Ahmed,Tuesday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(FT)-FA26-AM,BS(FT),FA26-AM,DG-C3
+F41,Maria Ahmed,Tuesday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(FT)-FA26-AM,BS(FT),FA26-AM,DG-C3
+F41,Maria Ahmed,Wednesday,08:00,08:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DG-C3
+F41,Maria Ahmed,Wednesday,09:00,09:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DG-C3
+F41,Maria Ahmed,Wednesday,10:00,10:50,CS1231,Digital Logic Design Lab,CS1231-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DG-C3
+F41,Maria Ahmed,Thursday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C8
+F41,Maria Ahmed,Thursday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C8
+F41,Maria Ahmed,Thursday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DB-C8
+F41,Maria Ahmed,Friday,14:20,15:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C1
+F41,Maria Ahmed,Friday,15:20,16:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C1
+F41,Maria Ahmed,Friday,16:20,17:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C1
+F42,Dr. Muhammad Shafiq,Monday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,CG-C8
+F42,Dr. Muhammad Shafiq,Tuesday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C7
+F42,Dr. Muhammad Shafiq,Wednesday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DF-C1
+F42,Dr. Muhammad Shafiq,Wednesday,16:20,17:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DF-C1
+F42,Dr. Muhammad Shafiq,Wednesday,18:00,18:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,18:00,18:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,18:00,18:50,CS8110,Advanced Research Methods,CS8110-FA26-PHD(CS)-FA26-BE,PHD(CS),FA26-BE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,19:00,19:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,19:00,19:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,19:00,19:50,CS8110,Advanced Research Methods,CS8110-FA26-PHD(CS)-FA26-BE,PHD(CS),FA26-BE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,20:00,20:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(CS)-SP26-AE,MS(CS),SP26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,20:00,20:50,CS5110,Advanced Research Methods,CS5110-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,CG-C3
+F42,Dr. Muhammad Shafiq,Wednesday,20:00,20:50,CS8110,Advanced Research Methods,CS8110-FA26-PHD(CS)-FA26-BE,PHD(CS),FA26-BE,CG-C3
+F42,Dr. Muhammad Shafiq,Friday,14:20,15:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,DB-C11
+F42,Dr. Muhammad Shafiq,Friday,15:20,16:10,CS3220,Operating Systems,CS3220-FA26-BS(CS)-FA24-EM,BS(CS),FA24-EM,DB-C11
+F43,Dr. Abdul Qadar Kara,Monday,11:00,11:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,BG-C5
+F43,Dr. Abdul Qadar Kara,Monday,12:00,12:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,BG-C5
+F43,Dr. Abdul Qadar Kara,Tuesday,10:00,10:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DB-C4
+F43,Dr. Abdul Qadar Kara,Tuesday,11:00,11:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,DB-C4
+F43,Dr. Abdul Qadar Kara,Wednesday,10:00,10:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(AI)-SP25-AM,BS(AI),SP25-AM,BG-C5
+F43,Dr. Abdul Qadar Kara,Wednesday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,CG-C9
+F43,Dr. Abdul Qadar Kara,Thursday,08:00,08:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,CG-C9
+F43,Dr. Abdul Qadar Kara,Thursday,09:00,09:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,CG-C9
+F43,Dr. Abdul Qadar Kara,Thursday,10:00,10:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,CG-C9
+F44,Dr. Mudasar Ahmed,Monday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C7
+F44,Dr. Mudasar Ahmed,Monday,15:20,16:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C7
+F44,Dr. Mudasar Ahmed,Tuesday,16:20,17:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F44,Dr. Mudasar Ahmed,Wednesday,08:00,08:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C9
+F44,Dr. Mudasar Ahmed,Wednesday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C7
+F44,Dr. Mudasar Ahmed,Thursday,14:20,15:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F44,Dr. Mudasar Ahmed,Thursday,15:20,16:10,CS2520,Theory of Automata,CS2520-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F44,Dr. Mudasar Ahmed,Friday,08:00,08:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C9
+F44,Dr. Mudasar Ahmed,Friday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C9
+F45,Dr. Shamsa Kanwal,Thursday,13:20,14:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DG-C5
+F45,Dr. Shamsa Kanwal,Thursday,14:20,15:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CF-C1
+F45,Dr. Shamsa Kanwal,Thursday,15:20,16:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CF-C1
+F45,Dr. Shamsa Kanwal,Thursday,16:20,17:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CF-C1
+F45,Dr. Shamsa Kanwal,Friday,09:00,09:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DG-C5
+F45,Dr. Shamsa Kanwal,Friday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DG-C5
+F45,Dr. Shamsa Kanwal,Saturday,11:00,11:50,MT2300,Probability and Statistics,MT2300-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DG-C4
+F45,Dr. Shamsa Kanwal,Saturday,12:00,12:50,MT2300,Probability and Statistics,MT2300-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DG-C4
+F45,Dr. Shamsa Kanwal,Saturday,13:20,14:10,MT2300,Probability and Statistics,MT2300-FA26-BS(AI)-FA24-AM,BS(AI),FA24-AM,DG-C4
+F46,Ani Haider,Monday,08:00,08:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DG-C4
+F46,Ani Haider,Monday,09:00,09:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DG-C4
+F46,Ani Haider,Tuesday,08:00,08:50,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F46,Ani Haider,Tuesday,09:00,09:50,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F46,Ani Haider,Wednesday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DB-C9
+F46,Ani Haider,Wednesday,11:00,11:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DB-C9
+F46,Ani Haider,Wednesday,14:20,15:10,MT1180,Basic Maths-II,MT1180-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,CF-C4
+F46,Ani Haider,Wednesday,15:20,16:10,MT1180,Basic Maths-II,MT1180-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,CF-C4
+F46,Ani Haider,Wednesday,16:20,17:10,MT1180,Basic Maths-II,MT1180-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,CF-C4
+F46,Ani Haider,Thursday,08:00,08:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,DF-C3
+F46,Ani Haider,Thursday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DF-C3
+F46,Ani Haider,Friday,08:00,08:50,CS2620,Discrete Structures,CS2620-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F47,Syeda Aimen Naeem,Monday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DF-C1
+F47,Syeda Aimen Naeem,Monday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DF-C1
+F47,Syeda Aimen Naeem,Monday,11:00,11:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CG-C8
+F47,Syeda Aimen Naeem,Tuesday,08:00,08:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CG-C8
+F47,Syeda Aimen Naeem,Tuesday,09:00,09:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CG-C8
+F47,Syeda Aimen Naeem,Wednesday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,DF-C1
+F47,Syeda Aimen Naeem,Wednesday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DG-C4
+F47,Syeda Aimen Naeem,Friday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DG-C4
+F47,Syeda Aimen Naeem,Friday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DG-C4
+F47,Syeda Aimen Naeem,Friday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F47,Syeda Aimen Naeem,Friday,13:20,14:10,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F48,Azmat Khan,Monday,14:20,15:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F48,Azmat Khan,Monday,15:20,16:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F48,Azmat Khan,Wednesday,10:00,10:50,CS4110,Human Computer Interaction,CS4110-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,CF-C6
+F48,Azmat Khan,Wednesday,11:00,11:50,CS4110,Human Computer Interaction,CS4110-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,CF-C6
+F48,Azmat Khan,Wednesday,14:20,15:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C4
+F48,Azmat Khan,Wednesday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C2
+F48,Azmat Khan,Wednesday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C2
+F48,Azmat Khan,Thursday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,CG-C3
+F48,Azmat Khan,Friday,13:20,14:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,CF-C3
+F48,Azmat Khan,Friday,14:20,15:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C4
+F48,Azmat Khan,Friday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,CG-C4
+F48,Azmat Khan,Friday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AF-C2
+F49,Summiya Iqbal,Tuesday,12:00,12:50,CS1410,Computer Programming,CS1410-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,DG-C5
+F49,Summiya Iqbal,Tuesday,13:20,14:10,CS1410,Computer Programming,CS1410-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,DG-C5
+F49,Summiya Iqbal,Tuesday,15:20,16:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F49,Summiya Iqbal,Tuesday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F49,Summiya Iqbal,Wednesday,10:00,10:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DG-C5
+F49,Summiya Iqbal,Wednesday,11:00,11:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DG-C5
+F49,Summiya Iqbal,Thursday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-DM,BS(CS),FA26-DM,DG-C5
+F49,Summiya Iqbal,Friday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,DG-C5
+F49,Summiya Iqbal,Friday,14:20,15:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-AM,BS(CS),FA23-AM,BG-C5
+F50,Afaq Tariq,Monday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C3
+F50,Afaq Tariq,Tuesday,08:00,08:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,CG-C7
+F50,Afaq Tariq,Tuesday,09:00,09:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,CG-C7
+F50,Afaq Tariq,Wednesday,08:00,08:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,AG-C1
+F50,Afaq Tariq,Wednesday,09:00,09:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,AG-C1
+F50,Afaq Tariq,Wednesday,13:20,14:10,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-BM,BS(CS),SP25-BM,CG-C7
+F50,Afaq Tariq,Wednesday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F50,Afaq Tariq,Wednesday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F50,Afaq Tariq,Thursday,16:20,17:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,CG-C4
+F50,Afaq Tariq,Friday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,AG-C1
+F50,Afaq Tariq,Friday,14:20,15:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C3
+F50,Afaq Tariq,Friday,15:20,16:10,CS3530,Computer Organization and Architecture,CS3530-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C3
+F51,Emaan Ayesha Binte Anwer,Monday,11:00,11:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C4
+F51,Emaan Ayesha Binte Anwer,Monday,12:00,12:50,SS2440,Professional Practices,SS2440-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C4
+F51,Emaan Ayesha Binte Anwer,Tuesday,08:00,08:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,AF-C2
+F51,Emaan Ayesha Binte Anwer,Tuesday,09:00,09:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,AF-C2
+F51,Emaan Ayesha Binte Anwer,Tuesday,10:00,10:50,SS2440,Professional Practices,SS2440-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,CG-C2
+F51,Emaan Ayesha Binte Anwer,Tuesday,11:00,11:50,SS2440,Professional Practices,SS2440-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,CG-C2
+F51,Emaan Ayesha Binte Anwer,Wednesday,08:00,08:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,CG-C2
+F51,Emaan Ayesha Binte Anwer,Thursday,10:00,10:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,CG-C2
+F51,Emaan Ayesha Binte Anwer,Thursday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,CG-C2
+F51,Emaan Ayesha Binte Anwer,Friday,11:00,11:50,CS2510,Data Structures and Algorithms,CS2510-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,CF-C7
+F52,Muhammad Ali,Monday,11:00,11:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C7
+F52,Muhammad Ali,Monday,12:00,12:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C7
+F52,Muhammad Ali,Tuesday,08:00,08:50,CS2320,AI Programming with Python,CS2320-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,DG-C2
+F52,Muhammad Ali,Tuesday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C7
+F52,Muhammad Ali,Wednesday,10:00,10:50,CS2320,AI Programming with Python,CS2320-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,DG-C2
+F52,Muhammad Ali,Wednesday,11:00,11:50,CS2320,AI Programming with Python,CS2320-FA26-BS(FT)-SP25-AM,BS(FT),SP25-AM,DG-C2
+F52,Muhammad Ali,Wednesday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,AF-C1
+F52,Muhammad Ali,Thursday,08:00,08:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,AF-C1
+F52,Muhammad Ali,Thursday,09:00,09:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,AF-C1
+F52,Muhammad Ali,Thursday,14:20,15:10,CS2310,Programming for AI,CS2310-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,BG-C4
+F52,Muhammad Ali,Thursday,15:20,16:10,CS2310,Programming for AI,CS2310-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,BG-C4
+F52,Muhammad Ali,Friday,12:00,12:50,CS2310,Programming for AI,CS2310-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,BG-C4
+F53,Shahid Hussain,Monday,09:00,09:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,AG-C1
+F53,Shahid Hussain,Monday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,AG-C1
+F53,Shahid Hussain,Monday,11:00,11:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,DF-C1
+F53,Shahid Hussain,Monday,13:20,14:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,CF-C3
+F53,Shahid Hussain,Monday,14:20,15:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F53,Shahid Hussain,Monday,15:20,16:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F53,Shahid Hussain,Tuesday,12:00,12:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CG-C4
+F53,Shahid Hussain,Tuesday,13:20,14:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-BM,BS(CS),FA26-BM,CG-C4
+F53,Shahid Hussain,Tuesday,16:20,17:10,CS2420,Operations Research,CS2420-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F53,Shahid Hussain,Wednesday,09:00,09:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F53,Shahid Hussain,Wednesday,10:00,10:50,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DF-C1
+F53,Shahid Hussain,Thursday,15:20,16:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,AF-C2
+F53,Shahid Hussain,Thursday,16:20,17:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,AF-C2
+F53,Shahid Hussain,Friday,13:20,14:10,MT1140,Calculus and Analytical Geometry,MT1140-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,DG-C4
+F53,Shahid Hussain,Friday,15:20,16:10,MT3410,Numerical Computing,MT3410-FA26-BS(CS)-FA23-BM,BS(CS),FA23-BM,CF-C8
+F54,Shoaib Idrees,Monday,18:00,18:50,CS6420,Applied Programming,CS6420-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,CG-C5
+F54,Shoaib Idrees,Monday,18:00,18:50,CS6420,Applied Programming,CS6420-FA26-MS(SE)-FA26-AE,MS(SE),FA26-AE,CG-C5
+F54,Shoaib Idrees,Monday,19:00,19:50,CS6420,Applied Programming,CS6420-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,CG-C5
+F54,Shoaib Idrees,Monday,19:00,19:50,CS6420,Applied Programming,CS6420-FA26-MS(SE)-FA26-AE,MS(SE),FA26-AE,CG-C5
+F54,Shoaib Idrees,Monday,20:00,20:50,CS6420,Applied Programming,CS6420-FA26-MS(CS)-FA26-AE,MS(CS),FA26-AE,CG-C5
+F54,Shoaib Idrees,Monday,20:00,20:50,CS6420,Applied Programming,CS6420-FA26-MS(SE)-FA26-AE,MS(SE),FA26-AE,CG-C5
+F54,Shoaib Idrees,Tuesday,08:00,08:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,DB-C11
+F54,Shoaib Idrees,Tuesday,12:00,12:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,CG-C9
+F54,Shoaib Idrees,Tuesday,13:20,14:10,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,CG-C9
+F54,Shoaib Idrees,Wednesday,11:00,11:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,CG-C3
+F54,Shoaib Idrees,Wednesday,12:00,12:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CY)-SP26-AM,BS(CY),SP26-AM,CG-C3
+F54,Shoaib Idrees,Thursday,12:00,12:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,CG-C9
+F54,Shoaib Idrees,Saturday,08:00,08:50,CS4101,Web Development,CS4101-FA26-BS(CS)-SP24-BW,BS(CS),SP24-BW,DB-C10
+F54,Shoaib Idrees,Saturday,09:00,09:50,CS4101,Web Development,CS4101-FA26-BS(CS)-SP24-BW,BS(CS),SP24-BW,DB-C10
+F54,Shoaib Idrees,Saturday,10:00,10:50,CS4101,Web Development,CS4101-FA26-BS(CS)-SP24-BW,BS(CS),SP24-BW,DB-C10
+F55,Faizan Ur Rehman,Monday,08:00,08:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,Library Seminar Hall
+F55,Faizan Ur Rehman,Monday,09:00,09:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,Library Seminar Hall
+F55,Faizan Ur Rehman,Monday,10:00,10:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F55,Faizan Ur Rehman,Monday,12:00,12:50,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C2
+F55,Faizan Ur Rehman,Monday,13:20,14:10,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,AG-C2
+F55,Faizan Ur Rehman,Wednesday,10:00,10:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C4
+F55,Faizan Ur Rehman,Wednesday,11:00,11:50,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C4
+F55,Faizan Ur Rehman,Wednesday,14:20,15:10,CS4310,Information and Network Security,CS4310-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CG-C1
+F55,Faizan Ur Rehman,Wednesday,15:20,16:10,CS4310,Information and Network Security,CS4310-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CG-C1
+F55,Faizan Ur Rehman,Wednesday,16:20,17:10,CS4310,Information and Network Security,CS4310-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CG-C1
+F55,Faizan Ur Rehman,Thursday,08:00,08:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F55,Faizan Ur Rehman,Thursday,09:00,09:50,CS4350,Information Security,CS4350-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,AG-C2
+F55,Faizan Ur Rehman,Thursday,12:00,12:50,CS4163,Computer Networks,CS4163-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,DG-C1
+F55,Faizan Ur Rehman,Thursday,13:20,14:10,CS1230,Digital Logic Design,CS1230-FA26-BS(CS)-SP25-AM,BS(CS),SP25-AM,CG-C4
+F55,Faizan Ur Rehman,Friday,13:20,14:10,CS4350,Information Security,CS4350-FA26-BS(CS)-FA25-BM,BS(CS),FA25-BM,CF-C2
+F56,Sumera Syed,Tuesday,08:00,08:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,CG-C6
+F56,Sumera Syed,Tuesday,09:00,09:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,CG-C6
+F56,Sumera Syed,Tuesday,10:00,10:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F56,Sumera Syed,Wednesday,08:00,08:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CG-C7
+F56,Sumera Syed,Wednesday,09:00,09:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,CG-C7
+F56,Sumera Syed,Wednesday,11:00,11:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(AI)-SP26-AM,BS(AI),SP26-AM,CG-C6
+F56,Sumera Syed,Wednesday,12:00,12:50,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DG-C4
+F56,Sumera Syed,Wednesday,13:20,14:10,CS1260,Applications of Information and Communication Technologies,CS1260-FA26-BS(CS)-FA26-AM,BS(CS),FA26-AM,DG-C4
+F56,Sumera Syed,Thursday,08:00,08:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F56,Sumera Syed,Thursday,09:00,09:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-CM,BS(CS),SP26-CM,CG-C4
+F56,Sumera Syed,Thursday,13:20,14:10,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-BM,BS(CS),SP26-BM,DG-C1
+F57,Abdul Samad,Tuesday,08:00,08:50,CE4122,Introduction to Embedded System,CE4122-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CF-C5
+F57,Abdul Samad,Tuesday,09:00,09:50,CE4122,Introduction to Embedded System,CE4122-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CF-C8
+F57,Abdul Samad,Tuesday,10:00,10:50,CE4122,Introduction to Embedded System,CE4122-FA26-BE(SE)-FA23-AM,BE(SE),FA23-AM,CF-C8
+F57,Abdul Samad,Wednesday,13:20,14:10,NS1240,Applied Physics,NS1240-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,CF-C3
+F57,Abdul Samad,Thursday,08:00,08:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C1
+F57,Abdul Samad,Thursday,09:00,09:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C1
+F57,Abdul Samad,Thursday,12:00,12:50,NS1240,Applied Physics,NS1240-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,AG-C1
+F57,Abdul Samad,Thursday,13:20,14:10,NS1240,Applied Physics,NS1240-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,AG-C1
+F57,Abdul Samad,Friday,10:00,10:50,NS1240,Applied Physics,NS1240-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C1
+F57,Abdul Samad,Saturday,11:00,11:50,CE4280,Internet of Things,CE4280-FA26-BE(CSE)-FA23-AM,BE(CSE),FA23-AM,CF-C6
+F57,Abdul Samad,Saturday,12:00,12:50,CE4280,Internet of Things,CE4280-FA26-BE(CSE)-FA23-AM,BE(CSE),FA23-AM,CF-C6
+F57,Abdul Samad,Saturday,13:20,14:10,CE4280,Internet of Things,CE4280-FA26-BE(CSE)-FA23-AM,BE(CSE),FA23-AM,CF-C6
+F58,Muhammad Harris,Monday,13:20,14:10,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C4
+F58,Muhammad Harris,Tuesday,09:00,09:50,CS2320,AI Programming with Python,CS2320-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,DB-C7
+F58,Muhammad Harris,Tuesday,10:00,10:50,CS2320,AI Programming with Python,CS2320-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,DB-C7
+F58,Muhammad Harris,Tuesday,14:20,15:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C6
+F58,Muhammad Harris,Tuesday,15:20,16:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C6
+F58,Muhammad Harris,Wednesday,09:00,09:50,CS2320,AI Programming with Python,CS2320-FA26-BS(CB)-SP25-AM,BS(CB),SP25-AM,DG-C2
+F58,Muhammad Harris,Thursday,11:00,11:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C4
+F58,Muhammad Harris,Thursday,12:00,12:50,CS3520,Design and Analysis of Algorithms,CS3520-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C4
+F58,Muhammad Harris,Thursday,16:20,17:10,CS3230,Parallel and Distributed Computing,CS3230-FA26-BS(CS)-SP24-AM,BS(CS),SP24-AM,CG-C6
+F58,Muhammad Harris,Friday,18:00,18:50,CS5360,Tools and Techniques for Data Science,CS5360-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,DB-C8
+F58,Muhammad Harris,Friday,19:00,19:50,CS5360,Tools and Techniques for Data Science,CS5360-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,DB-C8
+F58,Muhammad Harris,Friday,20:00,20:50,CS5360,Tools and Techniques for Data Science,CS5360-FA26-MS(DS)-FA26-AE,MS(DS),FA26-AE,DB-C8
+F58,Muhammad Harris,Saturday,08:00,08:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-EW,BS(CS),SP26-EW,DG-C5
+F58,Muhammad Harris,Saturday,09:00,09:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-EW,BS(CS),SP26-EW,DG-C5
+F58,Muhammad Harris,Saturday,10:00,10:50,CS1420,Object Oriented Programming,CS1420-FA26-BS(CS)-SP26-EW,BS(CS),SP26-EW,DG-C5
+F59,Muhammad Jawwad,Tuesday,12:00,12:50,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CG-C8
+F59,Muhammad Jawwad,Tuesday,13:20,14:10,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CG-C8
+F59,Muhammad Jawwad,Wednesday,09:00,09:50,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C8
+F59,Muhammad Jawwad,Wednesday,10:00,10:50,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CG-C8
+F59,Muhammad Jawwad,Wednesday,15:20,16:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,AF-C1
+F59,Muhammad Jawwad,Wednesday,16:20,17:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,AF-C1
+F59,Muhammad Jawwad,Thursday,12:00,12:50,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,CF-C3
+F59,Muhammad Jawwad,Thursday,14:20,15:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F59,Muhammad Jawwad,Friday,10:00,10:50,CS3110,Software Engineering,CS3110-FA26-BS(SE)-FA25-CM,BS(SE),FA25-CM,CF-C8
+F59,Muhammad Jawwad,Friday,14:20,15:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F59,Muhammad Jawwad,Friday,15:20,16:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-BM,BS(SE),SP24-BM,AF-C2
+F59,Muhammad Jawwad,Friday,16:20,17:10,CS4180,Software Quality Engineering,CS4180-FA26-BS(SE)-SP24-AM,BS(SE),SP24-AM,AF-C1
+F60,Noman,Tuesday,09:00,09:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AF-C1
+F60,Noman,Tuesday,10:00,10:50,SS2440,Professional Practices,SS2440-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,AF-C1
+F60,Noman,Tuesday,15:20,16:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F60,Noman,Tuesday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F60,Noman,Wednesday,11:00,11:50,CS4110,Human Computer Interaction,CS4110-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,CF-C7
+F60,Noman,Wednesday,12:00,12:50,CS4110,Human Computer Interaction,CS4110-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,CF-C7
+F60,Noman,Thursday,16:20,17:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(PH)-SP25-AM,BS(PH),SP25-AM,DF-C3
+F60,Noman,Friday,11:00,11:50,CS4820,Generative AI (Large Language Model),CS4820-FA26-BS(CS)-SP24-AW,BS(CS),SP24-AW,DB-C10
+F60,Noman,Friday,12:00,12:50,CS4820,Generative AI (Large Language Model),CS4820-FA26-BS(CS)-SP24-AW,BS(CS),SP24-AW,DB-C10
+F60,Noman,Friday,13:20,14:10,CS4820,Generative AI (Large Language Model),CS4820-FA26-BS(CS)-SP24-AW,BS(CS),SP24-AW,DB-C10
+F60,Noman,Friday,14:20,15:10,CS4110,Human Computer Interaction,CS4110-FA26-BS(CS)-FA23-CM,BS(CS),FA23-CM,AG-C1
+F61,Saad Ali Asif,Monday,11:00,11:50,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,AG-C2
+F61,Saad Ali Asif,Thursday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,DG-C4
+F61,Saad Ali Asif,Thursday,11:00,11:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F61,Saad Ali Asif,Thursday,12:00,12:50,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CF-C7
+F61,Saad Ali Asif,Thursday,13:20,14:10,CS2230,Database Management Systems,CS2230-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,CF-C7
+F61,Saad Ali Asif,Friday,08:00,08:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F61,Saad Ali Asif,Friday,09:00,09:50,CS3110,Software Engineering,CS3110-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,CG-C7
+F61,Saad Ali Asif,Friday,12:00,12:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,AG-C1
+F61,Saad Ali Asif,Friday,13:20,14:10,CS1410,Computer Programming,CS1410-FA26-BS(CS)-FA26-EM,BS(CS),FA26-EM,AG-C1
+F61,Saad Ali Asif,Saturday,08:00,08:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CF-C7
+F61,Saad Ali Asif,Saturday,09:00,09:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CF-C7
+F61,Saad Ali Asif,Saturday,10:00,10:50,CS1410,Computer Programming,CS1410-FA26-BS(CS)-SP26-AW,BS(CS),SP26-AW,CF-C7
+F62,Furqan Ahmed,Tuesday,12:00,12:50,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,BG-C5
+F62,Furqan Ahmed,Tuesday,13:20,14:10,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,BG-C5
+F62,Furqan Ahmed,Wednesday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F62,Furqan Ahmed,Wednesday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F62,Furqan Ahmed,Wednesday,11:00,11:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(CY)-FA26-AM,BS(CY),FA26-AM,CG-C5
+F62,Furqan Ahmed,Wednesday,14:20,15:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,DB-C8
+F62,Furqan Ahmed,Wednesday,15:20,16:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,DB-C8
+F62,Furqan Ahmed,Wednesday,16:20,17:10,CS3311,Artificial Intelligence Lab,CS3311-FA26-BS(CS)-SP24-BM,BS(CS),SP24-BM,DB-C8
+F62,Furqan Ahmed,Thursday,08:00,08:50,CS1230,Digital Logic Design,CS1230-FA26-BS(SE)-SP25-AM,BS(SE),SP25-AM,BG-C5
+F63,Abdul Wasey,Wednesday,08:00,08:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C3
+F63,Abdul Wasey,Wednesday,09:00,09:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C3
+F63,Abdul Wasey,Wednesday,10:00,10:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(CS)-SP26-AM,BS(CS),SP26-AM,AG-C3
+F63,Abdul Wasey,Thursday,08:00,08:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,AG-C3
+F63,Abdul Wasey,Thursday,09:00,09:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,AG-C3
+F63,Abdul Wasey,Thursday,10:00,10:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(CS)-FA25-AM,BS(CS),FA25-AM,AG-C3
+F63,Abdul Wasey,Thursday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,DB-C10
+F63,Abdul Wasey,Thursday,12:00,12:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,DB-C10
+F63,Abdul Wasey,Thursday,13:20,14:10,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(AI)-FA25-AM,BS(AI),FA25-AM,DB-C10
+F63,Abdul Wasey,Friday,11:00,11:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DB-C3
+F63,Abdul Wasey,Friday,12:00,12:50,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DB-C3
+F63,Abdul Wasey,Friday,13:20,14:10,CS1421,Object Oriented Programming Lab,CS1421-FA26-BS(SE)-SP26-AM,BS(SE),SP26-AM,DB-C3
+F64,Abdul Hafeez,Monday,08:00,08:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DB-C8
+F64,Abdul Hafeez,Monday,09:00,09:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DB-C8
+F64,Abdul Hafeez,Monday,10:00,10:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-AM,BS(SE),FA25-AM,DB-C8
+F64,Abdul Hafeez,Tuesday,09:00,09:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,DG-C2
+F64,Abdul Hafeez,Tuesday,10:00,10:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,DG-C2
+F64,Abdul Hafeez,Tuesday,11:00,11:50,CS2511,Data Structures and Algorithms Lab,CS2511-FA26-BS(SE)-FA25-BM,BS(SE),FA25-BM,DG-C2
+F64,Abdul Hafeez,Thursday,14:20,15:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C5
+F64,Abdul Hafeez,Thursday,15:20,16:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C5
+F64,Abdul Hafeez,Thursday,16:20,17:10,CS3531,Computer Organization and Architecture Lab,CS3531-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,CG-C5
+F64,Abdul Hafeez,Friday,11:00,11:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,CS-C1
+F64,Abdul Hafeez,Friday,12:00,12:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,CS-C2
+F64,Abdul Hafeez,Friday,13:20,14:10,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(SE)-FA26-BM,BS(SE),FA26-BM,CS-C1
+F65,Muhammad Shujaat Ali,Monday,08:00,08:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C5
+F65,Muhammad Shujaat Ali,Monday,09:00,09:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C5
+F65,Muhammad Shujaat Ali,Monday,10:00,10:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(CS)-SP25-CM,BS(CS),SP25-CM,CG-C5
+F65,Muhammad Shujaat Ali,Tuesday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F65,Muhammad Shujaat Ali,Tuesday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F65,Muhammad Shujaat Ali,Tuesday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(AI)-FA26-BM,BS(AI),FA26-BM,DB-C3
+F65,Muhammad Shujaat Ali,Thursday,08:00,08:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,CG-C1
+F65,Muhammad Shujaat Ali,Thursday,09:00,09:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,CG-C1
+F65,Muhammad Shujaat Ali,Thursday,10:00,10:50,CS1261,Applications of Information and Communication Technologies Lab,CS1261-FA26-BS(CS)-FA26-CM,BS(CS),FA26-CM,CG-C1
+F65,Muhammad Shujaat Ali,Friday,08:00,08:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,CG-C5
+F65,Muhammad Shujaat Ali,Friday,09:00,09:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,CG-C5
+F65,Muhammad Shujaat Ali,Friday,10:00,10:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(SE)-FA26-AM,BS(SE),FA26-AM,CG-C5
+F66,Umama,Monday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C8
+F66,Umama,Monday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C8
+F66,Umama,Monday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-AM,BS(CS),FA24-AM,DB-C8
+F66,Umama,Tuesday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,DB-C8
+F66,Umama,Tuesday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,DB-C8
+F66,Umama,Tuesday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-DM,BS(CS),FA24-DM,DB-C8
+F66,Umama,Friday,08:00,08:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,DG-C3
+F66,Umama,Friday,09:00,09:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,DG-C3
+F66,Umama,Friday,10:00,10:50,CS2231,Database Management Systems Lab,CS2231-FA26-BS(SE)-SP25-BM,BS(SE),SP25-BM,DG-C3
+F67,Fayaz Hussain,Monday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,AG-C3
+F67,Fayaz Hussain,Monday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,AG-C3
+F67,Fayaz Hussain,Monday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-CM,BS(CS),FA24-CM,AG-C3
+F67,Fayaz Hussain,Tuesday,14:20,15:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C3
+F67,Fayaz Hussain,Tuesday,15:20,16:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C3
+F67,Fayaz Hussain,Tuesday,16:20,17:10,CS3221,Operating Systems Lab,CS3221-FA26-BS(CS)-FA24-BM,BS(CS),FA24-BM,AG-C3
+F67,Fayaz Hussain,Wednesday,11:00,11:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DB-C10
+F67,Fayaz Hussain,Wednesday,12:00,12:50,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DB-C10
+F67,Fayaz Hussain,Wednesday,13:20,14:10,CS1411,Computer Programming Lab,CS1411-FA26-BS(AI)-FA26-AM,BS(AI),FA26-AM,DB-C10
